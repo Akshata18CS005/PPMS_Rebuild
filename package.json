@@ -1,0 +1,33 @@
+{
+  "name": "ppms",
+  "version": "1.0.0",
+  "description": "NTT DATA Project Portfolio Management System",
+  "private": true,
+  "scripts": {
+    "dev": "node run-dev.js",
+    "client": "cd client && npm run dev",
+    "server": "cd server && node src/index.js",
+    "client:install": "cd client && npm install",
+    "server:install": "cd server && npm install",
+    "install:all": "npm run client:install && npm run server:install",
+    "prisma:generate": "cd server && npx prisma generate",
+    "start": "node run-dev.js"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.101.1",
+    "axios": "^1.18.1",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^1.21.0",
+    "mssql": "^12.6.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-hook-form": "^7.80.0",
+    "react-hot-toast": "^2.6.0",
+    "react-router-dom": "^7.18.0",
+    "recharts": "^3.9.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.3",
+    "vite": "^8.1.0"
+  }
+}
